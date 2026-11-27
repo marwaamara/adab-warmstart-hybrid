@@ -1,0 +1,28 @@
+{
+  "experiment": "CNN-BiGRU+Aug",
+  "seed": 123,
+  "warmstart_from": null,
+  "data": {
+    "adab_root": "../ADAB_extracted",
+    "sets": [
+      "set_1",
+      "set_2",
+      "set_3"
+    ],
+    "top_k_classes": 50,
+    "max_seq_len": 200,
+    "feature_dim": 8,
+    "test_size": 0.2,
+    "val_size": 0.1,
+    "split_seed": 42
+  },
+  "train": {
+    "batch_size": 32,
+    "epochs": 30,
+    "patience": 8,
+    "learning_rate": 0.001,
+    "weight_decay": 0.0001,
+    "lr_schedule": "cosine",
+    "clipnorm": 5.0
+  }
+}

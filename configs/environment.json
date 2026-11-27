@@ -1,0 +1,13 @@
+{
+  "python_version": "3.13.6 (tags/v3.13.6:4e66535, Aug  6 2025, 14:36:00) [MSC v.1944 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "processor": "Intel64 Family 6 Model 142 Stepping 12, GenuineIntel",
+  "tensorflow": "2.20.0",
+  "numpy": "2.4.4",
+  "pandas": "2.3.3",
+  "sklearn": "1.8.0",
+  "matplotlib": "3.10.8",
+  "seaborn": "0.13.2",
+  "gpus": [],
+  "tf_built_with_cuda": false
+}
